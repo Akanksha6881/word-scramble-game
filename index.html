@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Word Scramble Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 1. LANDING -->
+<div class="screen active" id="landing">
+    <h1>Word Scramble</h1>
+    <p class="subtitle">Learn • Play • Improve</p>
+    <button onclick="showScreen('instructions')">Start</button>
+    <button class="link-btn" onclick="showScreen('about')">About</button>
+</div>
+
+<!-- 2. INSTRUCTIONS -->
+<div class="screen" id="instructions">
+    <h2>How to Play</h2>
+    <div class="instruction-box">
+        <p>• Unscramble the given word</p>
+        <p>• Type the correct word</p>
+        <p>• 30 seconds per word</p>
+        <p>• No hints provided</p>
+        <p>• You can pause or change level anytime</p>
+    </div>
+    <button onclick="showScreen('levels')">Continue</button>
+</div>
+
+<!-- 3. LEVEL SELECTION -->
+<div class="screen" id="levels">
+    <h2>Select Difficulty</h2>
+    <div class="levels">
+        <button onclick="startGame('easy')">Easy</button>
+        <button onclick="startGame('medium')">Medium</button>
+        <button onclick="startGame('hard')">Hard</button>
+    </div>
+</div>
+
+<!-- 4. GAME -->
+<div class="screen" id="game">
+    <h2 id="levelTitle"></h2>
+
+    <div class="game-card">
+        <h1 id="scrambledWord"></h1>
+
+        <input type="text" id="userInput" placeholder="Enter correct word">
+
+        <div class="info">
+            <span>Time: <b id="time">30</b>s</span>
+            <span>Score: <b id="score">0</b></span>
+        </div>
+
+        <div class="buttons">
+            <button onclick="checkWord()">Submit</button>
+            <button onclick="nextWord()">Skip</button>
+        </div>
+    </div>
+
+    <div class="game-nav">
+        <button class="link-btn" onclick="pauseGame()">Pause</button>
+        <button class="link-btn" onclick="goToLevels()">Change Level</button>
+    </div>
+</div>
+
+<!-- 5. PAUSE -->
+<div class="screen" id="pause">
+    <h2>Game Paused</h2>
+    <button onclick="resumeGame()">Resume</button>
+    <button onclick="goToLevels()">Change Difficulty</button>
+    <button onclick="endGame()">Quit</button>
+</div>
+
+<!-- 6. STATS -->
+<div class="screen" id="stats">
+    <h2>Game Statistics</h2>
+    <p>Total Attempts: <b id="attempts"></b></p>
+    <p>Correct Answers: <b id="correct"></b></p>
+    <p>Accuracy: <b id="accuracy"></b>%</p>
+    <button onclick="showScreen('result')">Continue</button>
+</div>
+
+<!-- 7. RESULT -->
+<div class="screen" id="result">
+    <h2>Game Over</h2>
+    <p>Your Final Score</p>
+    <h1 id="finalScore"></h1>
+    <button onclick="showScreen('levels')">Play Again</button>
+</div>
+
+<!-- 8. ABOUT -->
+<div class="screen" id="about">
+    <h2>About This Game</h2>
+    <div class="instruction-box">
+        <p>This Word Scramble Game is built using HTML, CSS and JavaScript.</p>
+        <p>It helps improve vocabulary, focus and problem-solving skills.</p>
+        <p>Designed as a clean, instruction-aligned learning game.</p>
+    </div>
+    <button onclick="showScreen('landing')">Back</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

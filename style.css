@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: #f5f6fa;
+    color: #2c2c2c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Screens */
+.screen {
+    display: none;
+    text-align: center;
+    animation: fade 0.35s ease;
+}
+
+.screen.active {
+    display: block;
+}
+
+/* Headings */
+h1 {
+    font-size: 3rem;
+    margin-bottom: 12px;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+button {
+    background: #6366f1;
+    color: #fff;
+    border: none;
+    padding: 12px 36px;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #4f46e5;
+}
+
+/* Instructions */
+.instruction-box {
+    background: #ffffff;
+    padding: 25px;
+    width: 380px;
+    border-radius: 14px;
+    margin: 0 auto 25px;
+    text-align: left;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.instruction-box p {
+    margin: 10px 0;
+    color: #444;
+}
+
+/* Levels */
+.levels {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Game Card */
+.game-card {
+    background: #ffffff;
+    padding: 32px;
+    width: 360px;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+}
+
+#scrambledWord {
+    letter-spacing: 6px;
+    margin: 20px 0;
+}
+
+/* Input */
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+/* Info */
+.info {
+    margin: 18px 0;
+    display: flex;
+    justify-content: space-between;
+    color: #555;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Back button */
+.back-btn {
+    margin-top: 18px;
+    background: transparent;
+    color: #6366f1;
+    border: none;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+.back-btn:hover {
+    text-decoration: underline;
+}
+
+/* Animation */
+@keyframes fade {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.link-btn {
+    background: transparent;
+    color: #6366f1;
+    border: none;
+    margin-top: 12px;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+.game-nav {
+    margin-top: 16px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
